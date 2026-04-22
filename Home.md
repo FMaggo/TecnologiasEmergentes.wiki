@@ -1,9 +1,9 @@
 # Análisis de Rendimiento: Paralelización de Transformaciones de Imagen con OpenMP
 
-> **Repositorio:** `image-transforms-omp`  
+> **Repositorio:** `TecnologiasEmergentes`  
 > **Wiki:** Reporte de rendimiento — Paralelismo a nivel de tareas  
 > **Lenguaje:** C + OpenMP  
-> **Fecha:** 2025
+> **Fecha:** 2026
 
 ---
 
