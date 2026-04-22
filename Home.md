@@ -9,15 +9,15 @@
 
 ## Tabla de Contenidos
 
-**1. Descripción del Proyecto**
-**2. Especificaciones del Equipo**
-**3. Transformaciones Implementadas**
-**4. Estrategia de Paralelización**
-**5. Imágenes de Prueba**
-**6. Compilación y Ejecución**
-**7. Resultados de Rendimiento**
-**8. Análisis y Conclusiones**
-**9. Capturas del Monitor de Sistema**
-**10. Referencias**
+1. **Descripción del Proyecto**
+2. **Especificaciones del Equipo**
+3. **Transformaciones Implementadas**
+4. **Estrategia de Paralelización**
+5. **Imágenes de Prueba**
+6. **Compilación y Ejecución**
+7. **Resultados de Rendimiento**
+8. **Análisis y Conclusiones**
+9. **Capturas del Monitor de Sistema**
+10. **Referencias**
 
 ---
